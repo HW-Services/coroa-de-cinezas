@@ -17,7 +17,7 @@ RPG de ação sombrio que roda no navegador (Three.js). Tem monstros compartilha
 3. Em **Authentication → Sign In / Providers → Email**, deixe **Email** ligado. Sobre **Confirm email**:
    - **Para o alfa com amigos, desligue.** O serviço de e-mail embutido do Supabase só envia para os membros do seu projeto e tem limite de poucos e-mails por hora.
    - Para exigir confirmação e permitir "Esqueci minha senha" para todo mundo, configure um SMTP próprio em **Authentication → Emails → SMTP Settings** (o Resend, por exemplo, tem plano gratuito). Depois ligue o **Confirm email**.
-4. Em **Authentication → URL Configuration**, coloque o endereço do site do jogo em **Site URL** e em **Redirect URLs**. É o endereço do passo 3, por exemplo `https://hw-services.github.io/coroa-de-cinezas/`.
+4. Em **Authentication → URL Configuration**, coloque o endereço do site do jogo em **Site URL** e em **Redirect URLs**. É o endereço do passo 3, por exemplo `https://hw-services.github.io/coroa-de-cinzas/`.
 5. Em **Project Settings → API**, copie:
    - **Project URL** (`https://xxxx.supabase.co`);
    - a chave **anon public** (ou **publishable**).
@@ -41,7 +41,7 @@ A chave anon é pública por natureza. Quem protege os dados são as regras de R
 
 1. Envie esta pasta para um repositório no GitHub (por exemplo `coroa-de-cinzas`).
 2. No repositório, abra **Settings → Pages → Build and deployment → Source** e escolha **GitHub Actions**.
-3. Cada `push` na branch `main` publica o site automaticamente (workflow em `.github/workflows/pages.yml`). O link fica no formato `https://hw-services.github.io/coroa-de-cinezas/`.
+3. Cada `push` na branch `main` publica o site automaticamente (workflow em `.github/workflows/pages.yml`). O link fica no formato `https://hw-services.github.io/coroa-de-cinzas/`.
 
 ---
 

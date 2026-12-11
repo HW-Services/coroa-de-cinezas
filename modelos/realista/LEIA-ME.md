@@ -4,7 +4,7 @@ Coloque aqui arquivos `.glb` para substituir o visual de monstros, chefes, NPCs 
 
 ## Passo a passo
 
-1. Abra o **Inspetor de Modelos** (`ferramentas/inspetor.html`, no site: `…/coroa-de-cinezas/ferramentas/inspetor.html`) e solte o `.glb` nele. Se as animações vierem em arquivos separados, solte todos juntos.
+1. Abra o **Inspetor de Modelos** (`ferramentas/inspetor.html`, no site: `…/coroa-de-cinzas/ferramentas/inspetor.html`) e solte o `.glb` nele. Se as animações vierem em arquivos separados, solte todos juntos.
 2. O inspetor mostra:
    - tamanho, ossos e triângulos;
    - quais animações ele reconheceu (parado, andar, correr, ataque, morte…).
